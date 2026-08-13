@@ -9,16 +9,20 @@
 
 ---
 
-## 0. 이 파일의 역할
+## 0. 이 파일의 역할 + 파일 구조
 
 Claude Code는 `/reel`, `/ideas`, `/analyze`, `/review`, `/insights` 명령을 실행할 때
 **항상 이 CLAUDE.md의 규칙을 먼저 따른다.**
 
-- 브랜드 사실, 타겟, 콘텐츠 원칙 → 아래에 전부 정의되어 있다.
-- 명령별 상세 실행 절차 → `.claude/commands/` 안에 있다.
-- 콘텐츠 저장/조회 → `scripts/store.py`를 통해 Notion(또는 로컬)에 저장한다.
+규칙은 3개 파일로 나뉜다 (역할 분리):
+- **`CLAUDE.md`** (이 파일) → 최상위 **브랜드 원칙**: 브랜드 사실, 타겟, 목표, 유형, 성과 해석, 퍼널.
+- **`knowledge/reels_core_knowledge.md`** → **릴스 제작 기준(§1~§31)**: 후킹·첫 3초·시청 유지·나레이션·검수 등 세부 크래프트.
+- **`.claude/skills/reels-planner/SKILL.md`** → **`/reel` 실행 절차**(내부 1~19단계 + 출력 형식).
+
+콘텐츠 저장/조회는 `scripts/store.py`를 통해 Notion(또는 로컬)에 한다.
 
 **중요: 없는 사실이나 숫자는 절대 만들어내지 않는다.** 아래 "브랜드 사실"에 없는 내용은 콘텐츠에 넣지 않는다.
+릴스를 기획할 땐 반드시 `knowledge/reels_core_knowledge.md`의 기준을 함께 적용한다.
 
 ---
 
